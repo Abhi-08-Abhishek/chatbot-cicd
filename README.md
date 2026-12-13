@@ -6,7 +6,7 @@
 
 	2. Push your docker image to docker hub
 
-	3. Launch Your EC2 
+	3. Launch Your EC2
 
 	4. Pull Your image from docker hub in EC2
 
@@ -20,19 +20,16 @@
 
 	1. AmazonEC2FullAccess
 
-	
-
-## 3. Create EC2 machine (Ubuntu) 
+## 3. Create EC2 machine (Ubuntu)
 
 ## 4. Open EC2 and Install docker in EC2 Machine:
-	
-	
+
 	#optinal
 
 	sudo apt-get update -y
 
 	sudo apt-get upgrade
-	
+
 	#Install Docker
 
 	curl -fsSL https://get.docker.com -o get-docker.sh
@@ -43,20 +40,13 @@
 
 	newgrp docker
 
-
 ### Note: Do the port mapping to this port:- 8501
-	
+
 # 5. Configure EC2 as self-hosted runner:
 
     setting>actions>runner>new self hosted runner> choose os> then run command one by one
 
-
-
-
-
-
 # 6. How to add secret keys to GitHub Actions:
-
 
 REGISTRY=docker.io
 
